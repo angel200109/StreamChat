@@ -126,8 +126,6 @@ export const queryWeatherApi = (
   );
 };
 
-
-
 // 定义接口6：上传文件接口（数据类型为 FormData）
 // 一般浏览器会自己生成 Content-Type: multipart/form-data; boundary=...
 export const uploadFile = (data: FormData): Promise<ApiResponse<string>> => {

@@ -1,0 +1,68 @@
+// PC端响应式断点变量
+@screen-md: 1024px;  // 小屏幕桌面
+@screen-lg: 1280px;  // 标准桌面
+@screen-xl: 1440px;  // 大屏桌面
+@screen-xxl: 1920px; // 超大屏
+
+// PC端容器响应式
+.container-responsive() {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  @media (min-width: @screen-lg) {
+    max-width: 1400px;
+    padding: 0 32px;
+  }
+
+  @media (min-width: @screen-xl) {
+    max-width: 1600px;
+    padding: 0 40px;
+  }
+}
+
+// PC端栅格系统
+.pc-grid(@columns: 12, @gap: 20px) {
+  display: grid;
+  gap: @gap;
+  grid-template-columns: repeat(@columns, 1fr);
+
+  @media (min-width: @screen-xl) {
+    gap: calc(@gap * 1.2);
+  }
+}
+
+// PC端布局混合
+.pc-layout() {
+  display: flex;
+  min-height: 100vh;
+
+  @media (min-width: @screen-xl) {
+    gap: 24px;
+  }
+}
+
+// PC端字体大小响应式
+.font-responsive() {
+  font-size: 14px;
+  line-height: 1.5;
+
+  @media (min-width: @screen-lg) {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  @media (min-width: @screen-xl) {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+}
+
+// PC端间距响应式
+.pc-spacing(@property: padding, @base: 20px, @large: 32px) {
+  @{property}: @base;
+
+  @media (min-width: @screen-xl) {
+    @{property}: @large;
+  }
+}
