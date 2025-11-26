@@ -1,0 +1,114 @@
+[2025-11-26T15:47:10.056] [ERROR] error - PermissionDeniedError: 403 The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.
+    at APIError.generate (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/error.mjs:47:20)
+    at OpenAI.makeStatusError (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/core.mjs:295:25)
+    at OpenAI.makeRequest (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/core.mjs:339:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async searchGoods (file:///D:/Code/Frontend/StreamChat/StreamChat-server/controller/goodsController.js:25:24)
+    at async serve (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\koa-static\index.js:53:9)
+    at async bodyParser (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\koa-bodyparser\index.js:78:5)
+    at async cors (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\@koa\cors\index.js:109:16)
+    at async responseHandler (file:///D:/Code/Frontend/StreamChat/StreamChat-server/config/responseHandler.js:20:3)
+    at async errorHandler (file:///D:/Code/Frontend/StreamChat/StreamChat-server/config/errorHandler.js:5:5) {
+  status: 403,
+  headers: {
+    'content-encoding': 'gzip',
+    'content-type': 'application/json',
+    date: 'Wed, 26 Nov 2025 07:47:09 GMT',
+    'req-arrive-time': '1764143230009',
+    'req-cost-time': '41',
+    'resp-start-time': '1764143230051',
+    server: 'istio-envoy',
+    'set-cookie': 'acw_tc=6d096685-dc66-4b76-91f6-5fe32c77692c9522f1efdb9e1faba8a9a66fb7999227;path=/;HttpOnly;Max-Age=1800',
+    'transfer-encoding': 'chunked',
+    vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding',
+    'x-envoy-upstream-service-time': '41',
+    'x-request-id': '6d096685-dc66-4b76-91f6-5fe32c77692c',
+    'Access-Control-Allow-Origin': '*'
+  },
+  request_id: '6d096685-dc66-4b76-91f6-5fe32c77692c',
+  error: {
+    message: 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.',
+    type: 'AllocationQuota.FreeTierOnly',
+    param: null,
+    code: 'AllocationQuota.FreeTierOnly'
+  },
+  code: 'AllocationQuota.FreeTierOnly',
+  param: null,
+  type: 'AllocationQuota.FreeTierOnly'
+}
+[2025-11-26T15:47:14.886] [ERROR] error - PermissionDeniedError: 403 The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.
+    at APIError.generate (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/error.mjs:47:20)
+    at OpenAI.makeStatusError (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/core.mjs:295:25)
+    at OpenAI.makeRequest (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/core.mjs:339:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async searchGoods (file:///D:/Code/Frontend/StreamChat/StreamChat-server/controller/goodsController.js:25:24)
+    at async serve (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\koa-static\index.js:53:9)
+    at async bodyParser (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\koa-bodyparser\index.js:78:5)
+    at async cors (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\@koa\cors\index.js:109:16)
+    at async responseHandler (file:///D:/Code/Frontend/StreamChat/StreamChat-server/config/responseHandler.js:20:3)
+    at async errorHandler (file:///D:/Code/Frontend/StreamChat/StreamChat-server/config/errorHandler.js:5:5) {
+  status: 403,
+  headers: {
+    'content-encoding': 'gzip',
+    'content-type': 'application/json',
+    date: 'Wed, 26 Nov 2025 07:47:14 GMT',
+    'req-arrive-time': '1764143234847',
+    'req-cost-time': '46',
+    'resp-start-time': '1764143234894',
+    server: 'istio-envoy',
+    'set-cookie': 'acw_tc=d1df74d1-3a41-4479-945d-332d613b3a845266410726aeb53b564e65e7a96f39c2;path=/;HttpOnly;Max-Age=1800',
+    'transfer-encoding': 'chunked',
+    vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding',
+    'x-envoy-upstream-service-time': '46',
+    'x-request-id': 'd1df74d1-3a41-4479-945d-332d613b3a84',
+    'Access-Control-Allow-Origin': '*'
+  },
+  request_id: 'd1df74d1-3a41-4479-945d-332d613b3a84',
+  error: {
+    message: 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.',
+    type: 'AllocationQuota.FreeTierOnly',
+    param: null,
+    code: 'AllocationQuota.FreeTierOnly'
+  },
+  code: 'AllocationQuota.FreeTierOnly',
+  param: null,
+  type: 'AllocationQuota.FreeTierOnly'
+}
+[2025-11-26T15:47:41.091] [ERROR] error - PermissionDeniedError: 403 The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.
+    at APIError.generate (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/error.mjs:47:20)
+    at OpenAI.makeStatusError (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/core.mjs:295:25)
+    at OpenAI.makeRequest (file:///D:/Code/Frontend/StreamChat/StreamChat-server/node_modules/openai/core.mjs:339:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async searchGoods (file:///D:/Code/Frontend/StreamChat/StreamChat-server/controller/goodsController.js:25:24)
+    at async serve (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\koa-static\index.js:53:9)
+    at async bodyParser (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\koa-bodyparser\index.js:78:5)
+    at async cors (D:\Code\Frontend\StreamChat\StreamChat-server\node_modules\@koa\cors\index.js:109:16)
+    at async responseHandler (file:///D:/Code/Frontend/StreamChat/StreamChat-server/config/responseHandler.js:20:3)
+    at async errorHandler (file:///D:/Code/Frontend/StreamChat/StreamChat-server/config/errorHandler.js:5:5) {
+  status: 403,
+  headers: {
+    'content-encoding': 'gzip',
+    'content-type': 'application/json',
+    date: 'Wed, 26 Nov 2025 07:47:40 GMT',
+    'req-arrive-time': '1764143261070',
+    'req-cost-time': '35',
+    'resp-start-time': '1764143261105',
+    server: 'istio-envoy',
+    'set-cookie': 'acw_tc=9d4ed577-85dd-4ff7-b101-b647cde09394519f570674a758486842e8db3091a370;path=/;HttpOnly;Max-Age=1800',
+    'transfer-encoding': 'chunked',
+    vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding',
+    'x-envoy-upstream-service-time': '34',
+    'x-request-id': '9d4ed577-85dd-4ff7-b101-b647cde09394',
+    'Access-Control-Allow-Origin': '*'
+  },
+  request_id: '9d4ed577-85dd-4ff7-b101-b647cde09394',
+  error: {
+    message: 'The free tier of the model has been exhausted. If you wish to continue access the model on a paid basis, please disable the "use free tier only" mode in the management console.',
+    type: 'AllocationQuota.FreeTierOnly',
+    param: null,
+    code: 'AllocationQuota.FreeTierOnly'
+  },
+  code: 'AllocationQuota.FreeTierOnly',
+  param: null,
+  type: 'AllocationQuota.FreeTierOnly'
+}
